@@ -50,7 +50,7 @@ import org.harris.ScalePattern.*
 | Example                               | Output                                     |
 | ------------------------------------- | ------------------------------------------ |
 | Scale(Phrygian, C).pitches()          | [ C, DFlat, EFlat, F, G, AFlat, BFlat]     |
-| Scale(LydianAugmented, C).pitches() C | [ C, D, E; FSharp, GSharp, A, B ]          |
+| Scale(LydianAugmented, C).pitches()   | [ C, D, E; FSharp, GSharp, A, B ]          |
 
 ## Chords
 
