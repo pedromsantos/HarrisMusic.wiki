@@ -42,14 +42,15 @@ import org.harris.Pitch.*
 ## Scales
 
 ```kotlin
-import org.harris.Key.*
 import org.harris.Pitch.*
+import org.harris.ScaleDegree.*
+import org.harris.ScalePattern.*
 ```
 
-| Example                            | Output                                     |
-| ---------------------------------- | ------------------------------------------ |
-| createScaleNotes Phrygian C        | [ C; DFlat; EFlat; F; G; AFlat; BFlat]     |
-| createScaleNotes LydianAugmented C | [ C; D; E; FSharp; GSharp; A; B ]          |
+| Example                               | Output                                     |
+| ------------------------------------- | ------------------------------------------ |
+| Scale(Phrygian, C).pitches()          | [ C, DFlat, EFlat, F, G, AFlat, BFlat]     |
+| Scale(LydianAugmented, C).pitches() C | [ C, D, E; FSharp, GSharp, A, B ]          |
 
 ## Chords
 
